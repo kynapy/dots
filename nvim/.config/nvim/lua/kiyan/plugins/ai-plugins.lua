@@ -13,7 +13,7 @@ return {
                     llama_cpp = function()
                         return require("codecompanion.adapters").extend("openai_compatible", {
                             env = {
-                                url = "http://127.0.0.1:8080",
+                                url = "http://127.0.0.1:9931",
                                 api_key = "TERM",
                                 chat_url = "/v1/chat/completions",
                             },
@@ -36,8 +36,8 @@ return {
             --Refer to: https://github.com/olimorris/codecompanion.nvim/blob/main/lua/codecompanion/config.lua
             interactions = {
                 -- Swap between copilot and local llama.cpp
-                chat = { adapter = "copilot_acp", model = "auto" },
-                -- chat = { adapter = "llama_cpp" },
+                -- chat = { adapter = "copilot_acp", model = "auto" },
+                chat = { adapter = "llama_cpp" },
 
                 inline = { adapter = "llama_cpp" },
                 cmd = { adapter = "copilot_acp" },
