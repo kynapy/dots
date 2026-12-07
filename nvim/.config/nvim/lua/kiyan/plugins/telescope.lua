@@ -20,6 +20,8 @@ return {
         vim.keymap.set("n", "<leader>fs", builtin.live_grep, { desc = "Find String" })
         vim.keymap.set("n", "<leader>fc", builtin.grep_string, { desc = "Find Current" })
         vim.keymap.set("n", "<leader>todo", "<cmd>TodoTelescope<cr>", { desc = "Find Todos" })
+        vim.keymap.set("n", "<leader>fgs", builtin.git_status, { desc = "Find Git Status" })
+        vim.keymap.set("n", "<leader>fgb", builtin.git_branches, { desc = "Find Git Branches" })
 
         telescope.load_extension("fzf")
 
