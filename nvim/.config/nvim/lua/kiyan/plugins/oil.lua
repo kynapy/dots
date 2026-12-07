@@ -25,7 +25,6 @@ return {
                 end,
             },
 
-            vim.keymap.set("n", "<leader>tt", vim.cmd.NvimTreeToggle, { desc = "Tree Toggle" }),
             vim.keymap.set("n", "<leader>oil", function()
                 require("oil").toggle_float()
             end, { desc = "Toggle Oil file explorer" })
