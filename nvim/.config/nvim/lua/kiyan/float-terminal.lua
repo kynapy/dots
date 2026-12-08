@@ -22,17 +22,20 @@ local function create_floating_window(opts)
         buf = vim.api.nvim_create_buf(false, true)
     end
 
-    local win_config = {
+    local win = vim.api.nvim_open_win(buf, true, {
         relative = "editor",
         width = width,
         height = height,
-        col = col,
-        row = row,
+        col = math.floor((vim.o.columns - width) / 2),
+        row = math.max(0, vim.o.lines - height - 1),
         style = "minimal",
         border = "rounded",
-    }
-
-    local win = vim.api.nvim_open_win(buf, true, win_config)
+        title = " terminal ",
+        title_pos = "center",
+        -- Interior matches the editor background; border keeps its own highlight.
+        winhighlight = "NormalFloat:Normal,FloatBorder:FloatBorder,Title:FloatBorder",
+    })
+    vim.api.nvim_set_option_value("winblend", 30, { win = win })
 
     return { buf = buf, win = win }
 end
