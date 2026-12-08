@@ -46,7 +46,7 @@ return {
             opts = { log_level = "DEBUG" },
         },
         keys = {
-            { "<leader>ac", "<cmd>CodeCompanionChat Toggle<cr>", desc = "Code Companion Chat" },
+            { "<leader>chat", "<cmd>CodeCompanionChat Toggle<cr>", desc = "Code Companion Chat" },
         },
     },
 
