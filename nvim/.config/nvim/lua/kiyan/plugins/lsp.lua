@@ -46,7 +46,6 @@ return {
                 "rust_analyzer",
                 "gopls",
                 "bashls",
-                "jsonls",
             },
         },
         dependencies = {

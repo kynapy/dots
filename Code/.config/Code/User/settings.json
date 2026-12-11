@@ -18,51 +18,36 @@
     "workbench.startupEditor": "none",
     "explorer.compactFolders": false,
     "terminal.integrated.cursorBlinking": true,
+
     // Custom settings (Kiyan)
     "workbench.editor.limit.enabled": true,
     "workbench.editor.limit.value": 5,
     "workbench.editor.limit.perEditorGroup": true,
     "editor.cursorSurroundingLines": 300,
     "editor.scrollbar.verticalScrollbarSize": 30,
+
     // Vim Hotkeys
     "vim.normalModeKeyBindingsNonRecursive": [
         {
-            "before": [
-                "K"
-            ],
-            "commands": [
-                "editor.action.showHover"
-            ]
+            "before": ["K"],
+            "commands": ["editor.action.showHover"]
         }
     ],
     "vim.normalModeKeyBindings": [
         {
-            "before": [
-                ":"
-            ],
+            "before": [":"],
             "silent": true
         },
         {
-            "before": [
-                "<leader>",
-                "f",
-                "f"
-            ],
-            "commands": [
-                "workbench.action.quickOpen"
-            ]
+            "before": ["<leader>", "f", "f"],
+            "commands": ["workbench.action.quickOpen"]
         },
         {
-            "before": [
-                "<leader>",
-                "f",
-                "s"
-            ],
-            "commands": [
-                "workbench.action.findInFiles"
-            ]
+            "before": ["<leader>", "f", "s"],
+            "commands": ["workbench.action.findInFiles"]
         }
     ],
+
     // Vim
     "vim.useSystemClipboard": true,
     "vim.incsearch": true,
